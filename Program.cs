@@ -92,6 +92,9 @@ namespace Laba_One
             //Zadanie 8
             //int? degrees = int.Parse(Console.ReadLine());
             //Console.WriteLine($"{(degrees * 9 / 5) + 32} ");
+
+            //sjeofijspeofj
+            //awdawd
         }
     }
 }
